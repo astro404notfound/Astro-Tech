@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astro Tech & Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="logo">Astro<span>Tech</span>&<span>Design</span></a>
+  <button id="menuBtn" class="menu-btn"><i data-lucide="menu"></i></button>
+</header>
+
+<div id="dropdown" class="dropdown hide">
+  <a href="index.html" class="active"><i data-lucide="home"></i> Home</a>
+  <a href="service.html"><i data-lucide="briefcase"></i> Services</a>
+  <a href="about.html"><i data-lucide="user"></i> About</a>
+  <a href="contact.html"><i data-lucide="mail"></i> Contact</a>
+  <a href="https://wa.me/26659921847" target="_blank" class="glow-btn small"><i data-lucide="message-circle"></i> WhatsApp</a>
+</div>
+
+<main class="home-center">
+  <h1 class="title">Astro Tech & Design</h1>
+  <p class="subtitle">Web Development • Logo Design • Graphics • IT Support</p>
+  <p class="tagline">Fast. Clean. Built for business in Lesotho & beyond.</p>
+  <a href="service.html" class="glow-btn">View Services <i data-lucide="arrow-right"></i></a>
+</main>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const menu = document.getElementById('dropdown');
+  btn.onclick = () => menu.classList.toggle('hide');
+  lucide.createIcons();
+</script>
+<footer style="
+  margin-top:40px;
+  border-top:1px solid #2a2a3f;
+  background:#0c0c15;
+  backdrop-filter:blur(10px);
+  padding:20px;
+  text-align:center;
+">
+  <p style="
+    font-size:13px;
+    color:#a3a3c2;
+    font-weight:500;
+    font-family:'Sora', sans-serif;
+    margin:0;
+  ">
+    <span style="
+      background:linear-gradient(90deg,#8b5cf6,#ec4899,#06b6d4);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      font-weight:800;
+      margin-right:4px;
+    ">Astro Tech & Design</span> 
+    © 2026. All Rights Reserved.
+  </p>
+</footer>
+</body>
+</html>
