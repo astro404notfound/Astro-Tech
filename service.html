@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Astro Tech & Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="style.css">
+<style>
+.main{height:calc(100vh - 60px);overflow:auto;padding:24px}
+h1{font-size:28px;margin-bottom:20px}
+.card{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:20px;margin-bottom:14px;transition:.3s;
+}
+.card:hover{border-color:var(--accent1);box-shadow:0 0 20px #8b5cf633}
+.card h3{display:flex;align-items:center;gap:10px;font-size:16px;margin-bottom:6px}
+.card svg{width:20px;height:20px;color:var(--accent1)}
+.card p{font-size:13px;color:var(--muted)}
+.price{font-weight:600;color:var(--text);margin-top:8px}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="logo">Astro<span>Tech</span><span>&</span>Design</a>
+  <button id="menuBtn" class="menu-btn"><i data-lucide="menu"></i></button>
+</header>
+
+<div id="dropdown" class="dropdown hide">
+  <a href="index.html"><i data-lucide="home"></i> Home</a>
+  <a href="services.html" class="active"><i data-lucide="briefcase"></i> Services</a>
+  <a href="about.html"><i data-lucide="user"></i> About</a>
+  <a href="contact.html"><i data-lucide="mail"></i> Contact</a>
+  <a href="https://wa.me/26659921847" target="_blank" class="glow-btn small"><i data-lucide="message-circle"></i> WhatsApp</a>
+</div>
+
+<main class="main">
+  <h1>Services</h1>
+  
+  <div class="card">
+    <h3><i data-lucide="code-2"></i> Web Development</h3>
+    <p>Fast, mobile-first sites. Landing pages to web apps.</p>
+    <p class="price">From M2,500</p>
+  </div>
+
+  <div class="card">
+    <h3><i data-lucide="pen-tool"></i> Logo Design</h3>
+    <p>3 concepts, 2 revisions. PNG, SVG + social kit.</p>
+    <p class="price">From M150</p>
+  </div>
+
+  <div class="card">
+    <h3><i data-lucide="image"></i> Graphic Design</h3>
+    <p>Posters, social posts, flyers, menus. Print + digital.</p>
+    <p class="price">From M100</p>
+  </div>
+
+  <div class="card">
+    <h3><i data-lucide="wrench"></i> IT Support</h3>
+    <p>Website fixes, hosting, domains, email, PC help.</p>
+    <p class="price">From M500</p>
+  </div>
+</main>
+
+<script>
+  document.getElementById('menuBtn').onclick = () => document.getElementById('dropdown').classList.toggle('hide');
+  lucide.createIcons();
+</script>
+<footer style="
+  margin-top:40px;
+  border-top:1px solid #2a2a3f;
+  background:#0c0c15;
+  backdrop-filter:blur(10px);
+  padding:20px;
+  text-align:center;
+">
+  <p style="
+    font-size:13px;
+    color:#a3a3c2;
+    font-weight:500;
+    font-family:'Sora', sans-serif;
+    margin:0;
+  ">
+    <span style="
+      background:linear-gradient(90deg,#8b5cf6,#ec4899,#06b6d4);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      font-weight:800;
+      margin-right:4px;
+    ">Astro Tech & Design</span> 
+    © 2026. All Rights Reserved.
+  </p>
+</footer>
+</body>
+</html>
