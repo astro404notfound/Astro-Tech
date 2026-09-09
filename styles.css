@@ -1,5 +1,5 @@
 /* Final device layout safeguards */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-x:hidden}
 .site-footer{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important;min-height:105px!important;padding:26px 0!important}.site-footer>.brand{flex:0 0 auto}.site-footer>p{margin:0!important;text-align:center!important;color:var(--muted)!important;font:10px var(--mono)!important}.footer-meta{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:16px!important;flex-wrap:wrap!important;color:var(--muted)!important;font:10px var(--mono)!important}.footer-meta a{color:var(--muted)!important;text-decoration:none!important}.footer-meta a:hover{color:var(--green)!important}.footer-meta span{white-space:nowrap!important}
 @media screen and (max-width:760px){
 	.services-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;width:100%!important}
@@ -15,6 +15,16 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 	.hero{min-height:0!important;padding-top:48px!important;padding-bottom:70px!important}
 	.hero-visual{height:320px!important;min-height:320px!important}
 	.contact-panel{width:100%!important}
+	.hero,.catalogue-hero,.web-hero,.repair-hero,.design-hero,.support-hero{display:block!important;width:100%!important;min-height:0!important;padding-top:48px!important;padding-bottom:64px!important}
+	.hero-copy,.catalogue-hero>div:first-child,.web-hero>div:first-child,.repair-hero>div:first-child,.design-hero>div:first-child,.support-hero>div:first-child{width:100%!important;max-width:none!important}
+	.hero-visual,.catalogue-orbit,.web-hero-mark,.repair-hero-mark,.design-hero-mark,.support-hero-mark{margin:48px auto 0!important;max-width:100%!important}
+	.hero-visual{height:300px!important;min-height:300px!important}
+	.catalogue-orbit,.web-hero-mark,.repair-hero-mark,.design-hero-mark,.support-hero-mark{width:min(280px,82vw)!important;height:min(280px,82vw)!important}
+	.hero-actions,.support-actions{width:100%!important}
+	.signal-bar{display:block!important;width:100%!important;margin-bottom:64px!important}
+	.signal-bar .signal-item{width:100%!important}
+	.statement-bottom,.contact-panel,.web-foot,.repair-help,.design-help,.support-help{display:block!important;width:100%!important}
+	.statement-bottom>p,.web-foot>div:last-child,.repair-help>div:last-child,.design-help>div:last-child,.support-help>div:last-child{width:100%!important;max-width:none!important;margin-top:36px!important}
 	.site-footer{display:grid!important;grid-template-columns:1fr!important;align-items:start!important;justify-content:initial!important;gap:18px!important;min-height:0!important;padding:28px 0!important;text-align:left!important}
 	.site-footer>.brand{font-size:11px!important}
 	.site-footer>p{order:2!important;text-align:left!important;line-height:1.5!important}
