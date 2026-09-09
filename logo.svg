@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Astro Tech and Design logo</title>
+  <desc id="desc">A clean orbital A logo with the ASTRO TECH AND DESIGN wordmark.</desc>
+  <defs>
+    <linearGradient id="mark" x1="220" y1="170" x2="580" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#667EEA"/>
+      <stop offset="1" stop-color="#4657B8"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="135" y1="390" x2="665" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FF88"/>
+      <stop offset=".5" stop-color="#667EEA"/>
+      <stop offset="1" stop-color="#FFD700"/>
+    </linearGradient>
+  </defs>
+  <circle cx="400" cy="350" r="230" fill="#05050A"/>
+  <circle cx="400" cy="350" r="230" fill="none" stroke="#667EEA" stroke-opacity=".16" stroke-width="2"/>
+  <ellipse cx="400" cy="350" rx="285" ry="108" transform="rotate(-23 400 350)" fill="none" stroke="url(#orbit)" stroke-width="10"/>
+  <path d="M218 250C270 185 360 155 454 168" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+  <path d="M258 555 374 188c8-25 44-25 52 0l116 367h-62l-27-91H347l-27 91h-62Zm106-145h72l-36-122-36 122Z" fill="url(#mark)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M326 410h148" stroke="#00FF88" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="136" cy="248" r="11" fill="#00FF88"/>
+  <circle cx="657" cy="466" r="11" fill="#FFD700"/>
+  <text x="400" y="672" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="10">ASTRO</text>
+  <text x="400" y="720" text-anchor="middle" fill="#AEB4C0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" letter-spacing="5">TECH &amp; DESIGN</text>
+</svg>
