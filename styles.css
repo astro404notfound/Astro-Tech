@@ -1,3 +1,20 @@
+/* Final device layout safeguards */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media screen and (max-width:760px){
+	.services-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;width:100%!important}
+	.service-card,.catalogue-card,.price-card,.repair-card,.repair-service-card,.design-card,.support-card{width:100%!important;max-width:100%!important;min-width:0!important;min-height:0!important;padding:24px!important;overflow:hidden!important;word-break:normal!important;overflow-wrap:anywhere!important}
+	.service-card{display:flex!important;flex-direction:column!important}
+	.service-card h3,.catalogue-card h2,.price-card h2,.repair-card h2,.repair-service-card h2,.design-card h2,.support-card h2{max-width:100%!important;overflow-wrap:anywhere!important}
+	.service-card p,.catalogue-card p,.price-card p,.repair-card p,.repair-service-card p,.design-card p,.support-card p{max-width:100%!important;overflow-wrap:anywhere!important}
+	.section-wrap{width:calc(100% - 32px)!important}
+	.site-header{width:calc(100% - 32px)!important}
+	.site-header .nav-links{display:grid!important;position:fixed!important;top:0!important;right:0!important;left:auto!important;width:min(84vw,340px)!important;height:100vh!important;height:100dvh!important;transform:translateX(105%)!important;visibility:hidden!important;z-index:100!important}
+	.site-header .nav-links.is-open{transform:translateX(0)!important;visibility:visible!important}
+	.menu-toggle{z-index:110!important}
+	.hero{min-height:0!important;padding-top:48px!important;padding-bottom:70px!important}
+	.hero-visual{height:320px!important;min-height:320px!important}
+	.contact-panel{width:100%!important}
+}
 .services .section-heading{display:grid!important;grid-template-columns:minmax(140px,.7fr) minmax(0,1.3fr)!important;align-items:end!important;gap:32px!important;width:100%!important;margin-bottom:65px!important}.services .section-heading-label{display:block!important;width:auto!important;margin:0!important;align-self:start!important}.services .section-title{display:block!important;width:auto!important;margin:0!important;line-height:.98!important}.services .section-title span{display:inline-block!important}@media(max-width:760px){.services .section-heading{display:block!important;margin-bottom:40px!important}.services .section-heading-label{margin:0 0 26px!important}.services .section-title{font-size:54px!important;line-height:.94!important}}
 .design-icon svg,.support-icon svg{display:block;width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.design-icon{width:48px}.support-icon{width:48px}.icon-logo{color:var(--green)}.icon-flyer,.icon-brochure{color:var(--blue)}.icon-poster,.icon-billboard{color:var(--gold)}.icon-invite,.icon-sign{color:#f8a8ff}.icon-profile,.icon-apparel{color:var(--green)}
 .catalogue-note-copy{display:block!important}.catalogue-note-copy .eyebrow{position:static!important;margin:0 0 25px!important}.catalogue-note-copy h2{margin:0!important;line-height:.94}.catalogue-note{align-items:flex-end}
