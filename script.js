@@ -5,6 +5,7 @@ const navigation = document.querySelector('#main-navigation');
 if (menuToggle && navigation) {
   menuToggle.addEventListener('click', () => {
     const isOpen = navigation.classList.toggle('is-open');
+    document.body.classList.toggle('menu-open', isOpen);
     menuToggle.setAttribute('aria-expanded', String(isOpen));
     menuToggle.textContent = isOpen ? 'Close' : 'Menu';
   });
@@ -12,9 +13,18 @@ if (menuToggle && navigation) {
   navigation.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
       navigation.classList.remove('is-open');
+      document.body.classList.remove('menu-open');
       menuToggle.setAttribute('aria-expanded', 'false');
       menuToggle.textContent = 'Menu';
     });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    navigation.classList.remove('is-open');
+    document.body.classList.remove('menu-open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.textContent = 'Menu';
   });
 }
 
