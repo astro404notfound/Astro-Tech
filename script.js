@@ -2,6 +2,34 @@ const revealItems = document.querySelectorAll('.reveal');
 const themeToggle = document.querySelector('.theme-toggle');
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#main-navigation');
+const searchForm = document.querySelector('.site-search');
+const searchInput = document.querySelector('.site-search input');
+const searchResults = document.querySelector('.search-results');
+
+const searchablePages = [
+  ['Home', 'Astro Tech & Design, technology, design, Leribe, Lesotho', 'index.html#top'],
+  ['Catalogue', 'services products web development IT support graphic design mobile repair', 'catalogue.html'],
+  ['Web Development', 'websites landing page business website online store booking platform prices', 'web-development.html'],
+  ['Mobile Repair', 'FRP Samsung Huawei Hisense itel iPhone charging screen LCD case protector prices', 'mobile-repair.html'],
+  ['Graphic Design', 'logo flyer poster invitation business profile brochure billboard sign board apparel', 'graphic-design.html'],
+  ['IT Support', 'computer setup software network Wi-Fi malware data backups security business technology', 'it-support.html'],
+  ['Privacy', 'privacy notice information data', 'privacy.html'],
+  ['Terms', 'terms use quotes projects', 'terms.html'],
+  ['Free AI Bio Tutor', 'biology AI study partner', 'https://astro-biotutor.onrender.com']
+];
+
+if (searchForm && searchInput && searchResults) {
+  const renderSearchResults = () => {
+    const query = searchInput.value.trim().toLowerCase();
+    if (!query) { searchResults.innerHTML = ''; searchResults.classList.remove('is-visible'); return; }
+    const matches = searchablePages.filter((page) => `${page[0]} ${page[1]}`.toLowerCase().includes(query)).slice(0, 6);
+    searchResults.innerHTML = matches.length ? matches.map((page) => `<a href="${page[2]}" role="option"><strong>${page[0]}</strong><small>${page[1].split(' ').slice(0, 6).join(' ')}...</small></a>`).join('') : '<span class="search-empty">No matching page found</span>';
+    searchResults.classList.add('is-visible');
+  };
+  searchInput.addEventListener('input', renderSearchResults);
+  searchForm.addEventListener('submit', (event) => { event.preventDefault(); renderSearchResults(); });
+  document.addEventListener('click', (event) => { if (!event.target.closest('.search-shell')) searchResults.classList.remove('is-visible'); });
+}
 
 const savedTheme = localStorage.getItem('astro-color-theme');
 if (savedTheme === 'aurora') document.documentElement.dataset.theme = 'aurora';
