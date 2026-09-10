@@ -3,21 +3,22 @@ const themeToggle = document.querySelector('.theme-toggle');
 const menuToggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#main-navigation');
 
-const savedTheme = localStorage.getItem('astro-theme');
-if (savedTheme === 'light') document.documentElement.dataset.theme = 'light';
+const savedTheme = localStorage.getItem('astro-color-theme');
+if (savedTheme === 'aurora') document.documentElement.dataset.theme = 'aurora';
 
 if (themeToggle) {
   const updateThemeButton = () => {
-    const isLight = document.documentElement.dataset.theme === 'light';
-    themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
-    themeToggle.querySelector('span').textContent = isLight ? '☾' : '☼';
+    const isAurora = document.documentElement.dataset.theme === 'aurora';
+    themeToggle.setAttribute('aria-label', isAurora ? 'Switch to Astro colors' : 'Switch to Aurora colors');
+    themeToggle.title = isAurora ? 'Switch to Astro colors' : 'Switch to Aurora colors';
+    themeToggle.querySelector('span').textContent = isAurora ? '✦' : '◒';
   };
 
   updateThemeButton();
   themeToggle.addEventListener('click', () => {
-    const isLight = document.documentElement.dataset.theme === 'light';
-    document.documentElement.dataset.theme = isLight ? 'dark' : 'light';
-    localStorage.setItem('astro-theme', isLight ? 'dark' : 'light');
+    const isAurora = document.documentElement.dataset.theme === 'aurora';
+    document.documentElement.dataset.theme = isAurora ? 'astro' : 'aurora';
+    localStorage.setItem('astro-color-theme', isAurora ? 'astro' : 'aurora');
     updateThemeButton();
   });
 }
