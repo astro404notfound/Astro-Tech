@@ -9,9 +9,9 @@ if (savedTheme === 'aurora') document.documentElement.dataset.theme = 'aurora';
 if (themeToggle) {
   const updateThemeButton = () => {
     const isAurora = document.documentElement.dataset.theme === 'aurora';
-    themeToggle.setAttribute('aria-label', isAurora ? 'Switch to Astro colors' : 'Switch to Aurora colors');
-    themeToggle.title = isAurora ? 'Switch to Astro colors' : 'Switch to Aurora colors';
-    themeToggle.querySelector('span').textContent = isAurora ? '✦' : '◒';
+    themeToggle.setAttribute('aria-label', isAurora ? 'Switch to dark mode' : 'Switch to light mode');
+    themeToggle.title = isAurora ? 'Switch to dark mode' : 'Switch to light mode';
+    themeToggle.querySelector('span').textContent = isAurora ? '☾' : '☼';
   };
 
   updateThemeButton();
