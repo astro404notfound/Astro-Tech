@@ -1,5 +1,6 @@
 /* Final device layout safeguards */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-x:hidden}
+.button,.header-cta,.filter-button,.menu-toggle,.button-whatsapp,button{border-radius:999px!important}
 .site-footer{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important;min-height:105px!important;padding:26px 0!important}.site-footer>.brand{flex:0 0 auto}.site-footer>p{margin:0!important;text-align:center!important;color:var(--muted)!important;font:10px var(--mono)!important}.footer-meta{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:16px!important;flex-wrap:wrap!important;color:var(--muted)!important;font:10px var(--mono)!important}.footer-meta a{color:var(--muted)!important;text-decoration:none!important}.footer-meta a:hover{color:var(--green)!important}.footer-meta span{white-space:nowrap!important}
 @media screen and (max-width:760px){
 	.services-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;width:100%!important}
