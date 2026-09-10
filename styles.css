@@ -1,3 +1,4 @@
+ .catalogue-core svg{display:block;width:58px;height:58px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px rgba(0,255,136,.8));transform:rotate(22deg)}
 /* Final device layout safeguards */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{overflow-x:hidden}
 .button,.header-cta,.filter-button,.menu-toggle,.button-whatsapp,button{border-radius:999px!important}
