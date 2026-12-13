@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Hanken+Grotesk:wght@400;500&display=swap");
+/* Astro Tech & Design: Basotho palette. Loaded after styles.css. */
+:root{--ink:#0A1030;--paper:#F2F5FF;--muted:#A3B0DC;--blue:#2F5BFF;--green:#1DB36A;--gold:#8FA8FF;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.06);--font:"Hanken Grotesk",system-ui,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+body{background:#0A1030;color:var(--paper)}
+h1,h2,h3,.brand,.button,.header-cta{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.noise{display:none}
+body:before,body:after{background:#2F5BFF!important;opacity:.14!important}
+.theme-toggle{display:none!important}
+.site-header{background:rgba(10,16,48,.92)!important;border-color:var(--line)!important}
+.service-card,.catalogue-card,.price-card,.repair-card,.repair-service-card,.design-card,.support-card,.signal-bar{background:#101A4A!important;border:0!important;border-radius:24px!important;box-shadow:none!important}
+.contact-panel{background:#14204F!important;border-radius:28px!important}
+.button,.header-cta{border-radius:16px!important}
+.button-primary,.header-cta{background:#2F5BFF!important;border-color:#2F5BFF!important;color:#fff!important}
+.button-whatsapp{background:#1DB36A!important;border-color:#1DB36A!important;color:#04210F!important}
+.galaxy-icon,.catalogue-core svg{filter:none!important}
+h1 span,h2 span{color:#8FA8FF!important}
+.eyebrow,.status-dot{color:#8FA8FF}
+.status-dot{background:#1DB36A!important}

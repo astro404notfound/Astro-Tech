@@ -1,95 +1,255 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Astro Tech & Design builds intelligent digital experiences for businesses in Lesotho and beyond." />
-  <title>Astro Tech & Design | Innovating Technology, Designing The Future</title>
-  <meta name="theme-color" content="#05050a" />
-  <meta property="og:title" content="Astro Tech & Design" />
-  <meta property="og:description" content="Technology, design, IT support, and mobile repair for businesses in Lesotho and beyond." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="logo.svg" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astro Tech &amp; Design | Innovating Technology, Designing The Future</title>
+<meta name="description" content="Astro Tech & Design builds websites, AI tools and brands for businesses in Lesotho and beyond. Home of Astro Bio Tutor and Codal.">
+<meta name="theme-color" content="#0A1030">
+<meta property="og:title" content="Astro Tech & Design">
+<meta property="og:image" content="logo.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1030'/%3E%3Cpath d='M16 52 32 22 48 52' fill='none' stroke='%232F5BFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M32 6l2.5 6.5L41 15l-6.5 2.5L32 24l-2.5-6.5L23 15l6.5-2.5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A1030;--bg2:#101A4A;--deep:#060A20;--ink:#F2F5FF;--mute:#A3B0DC;--blue:#2F5BFF;--green:#1DB36A;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:14px}
+.lead{color:var(--mute);max-width:56ch}
+header{position:sticky;top:0;z-index:5;background:rgba(10,16,48,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px "Bricolage Grotesque",sans-serif;letter-spacing:.04em}
+.brand small{font:500 12px "Hanken Grotesk",sans-serif;color:var(--mute);letter-spacing:.1em;display:block;margin-top:-2px}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font:500 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn:hover{background:#4A70FF}
+.btn.ghost{background:transparent;border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn.green{background:var(--green);border-color:var(--green);color:#04210F}
+.btn.green:hover{background:#2AC77A}
+.hero{position:relative;padding:96px 0 190px;overflow:hidden}
+.hero h1{font-size:clamp(42px,9vw,92px);max-width:13ch;margin-bottom:22px}
+.hero p{color:var(--mute);font-size:19px;max-width:48ch;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ridge{position:absolute;left:0;right:0;bottom:0;width:100%;height:170px;display:block}
+.prod{display:grid;gap:22px;margin-top:38px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:16px}
+.panel h3{font-size:28px}
+.panel p{color:var(--mute)}
+.shot{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:repeating-linear-gradient(135deg,#0D1642 0 14px,#0A1138 14px 28px);border:1px dashed rgba(255,255,255,.28);display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;padding:12px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.badge.on{border-color:var(--green);color:var(--green)}
+.term{background:var(--deep);border:1px solid var(--line);border-radius:10px;padding:16px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;color:#CFD8FF;overflow-x:auto;white-space:pre}
+.term .g{color:var(--green)}.term .m{color:var(--mute)}
+.cur{display:inline-block;width:8px;height:15px;background:var(--ink);vertical-align:-2px;animation:b 1.1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+.svc{margin-top:34px;border-top:1px solid var(--line)}
+.row{display:grid;gap:10px;padding:26px 0;border-bottom:1px solid var(--line);align-items:center}
+@media(min-width:760px){.row{grid-template-columns:1.1fr 2fr auto;gap:30px}}
+.row h3{font-size:24px}
+.row p{color:var(--mute)}
+.row a{color:var(--green);text-decoration:none;font-weight:500}
+.row a:hover{text-decoration:underline}
+.grid{display:grid;gap:16px;margin-top:34px;grid-template-columns:1fr 1fr}
+@media(min-width:860px){.grid{grid-template-columns:repeat(4,1fr)}}
+.proj b{display:block;margin-top:10px;font-weight:500}
+.proj span{color:var(--mute);font-size:15px}
+.about{background:var(--deep)}
+.about .wrap{display:grid;gap:30px}
+@media(min-width:860px){.about .wrap{grid-template-columns:1.2fr 1fr;align-items:end}}
+.coord{color:var(--mute);font-size:15px;border-left:3px solid var(--blue);padding-left:16px}
+.contact{display:grid;gap:34px}
+@media(min-width:860px){.contact{grid-template-columns:1fr 1fr}}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:15px;color:var(--mute)}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:13px 14px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.links{display:grid;gap:12px;align-content:start}
+.links a.btn{text-align:center}
+.links p{color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media(max-width:700px){nav{display:none}section{padding:64px 0}.hero{padding:64px 0 150px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cur{animation:none}}
+
+.btn{border-radius:16px}
+input,select,textarea{border-radius:14px}
+.hero{padding:56px 0 150px}
+.hero h1{font-size:clamp(38px,8vw,72px)}
+.prod{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 22px 18px;margin:30px -22px 0}
+.panel{flex:0 0 min(86vw,380px);scroll-snap-align:center;border-radius:28px;padding:16px;border:0;gap:14px}
+.panel:nth-child(1){background:#1B2F8F}
+.panel:nth-child(2){background:#0B3A2A}
+.panel:nth-child(3){background:#14204F}
+.panel>h3,.panel>p,.panel>.badges{padding:0 6px}
+.panel h3{font-size:32px}
+.panel .btn{text-align:center;padding:16px;margin-top:auto}
+.panel .badge{background:rgba(255,255,255,.1);border-color:transparent;color:var(--ink)}
+.shot{border-radius:18px;border:0;aspect-ratio:4/3}
+@media(min-width:1000px){.prod{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin:30px 0 0;padding:0}.panel{flex:none}}
+.svc{border:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:24px;border:0;border-radius:24px;background:var(--bg2);min-height:210px}
+.row h3{font-size:24px}
+.row p{font-size:15px}
+@media(max-width:560px){.svc{grid-template-columns:1fr}.row{min-height:0}}
+.contact>div:first-child{background:var(--bg2);border-radius:28px;padding:26px}
+.tabs{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;display:flex;gap:4px;background:rgba(16,26,74,.96);border:1px solid var(--line);border-radius:22px;padding:6px;backdrop-filter:blur(8px)}
+.tabs a{flex:1;text-align:center;padding:11px 4px;font-size:13px;text-decoration:none;color:var(--mute);border-radius:16px}
+.tabs a:hover,.tabs a:focus-visible{background:var(--blue);color:#fff}
+@media(min-width:701px){.tabs{display:none}}
+@media(max-width:700px){body{padding-bottom:92px}}
+</style>
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Astro Tech and Design home">
-      <span class="brand-mark"><i></i><i></i><i></i></span>
-      <span>ASTRO <em>TECH & DESIGN</em></span>
-    </a>
-    <div class="search-shell"><form class="site-search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input type="search" aria-label="Search the site" placeholder="Search the site" autocomplete="off" /><button type="submit" aria-label="Search">↵</button></form><div class="search-results" role="listbox"></div></div>
-    <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
-      <a href="catalogue.html">Catalogue</a>
-      <a href="#services">Services</a>
-      <a href="#work">Approach</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">Menu</button>
-    <button class="theme-toggle" type="button" aria-label="Switch to Aurora colors" title="Switch to Aurora colors"><span aria-hidden="true">◒</span></button>
-    <a class="header-cta" href="catalogue.html">Start a project <span>↗</span></a>
-  </header>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="Astro Tech and Design home">
+<svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 56 32 22 51 56" fill="none" stroke="#2F5BFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><line x1="23" y1="44" x2="41" y2="44" stroke="#1DB36A" stroke-width="6" stroke-linecap="round"/><path d="M32 4l2.6 7 7.4 2.6-7.4 2.6L32 23.2l-2.6-7L22 13.6l7.4-2.6z" fill="#fff"/></svg>
+<span>ASTRO<small>Tech &amp; Design</small></span>
+</a>
+<nav aria-label="Main"><a href="#products">Products</a><a href="#services">Services</a><a href="catalogue.html">Catalogue</a><a href="#work">Work</a><a href="#about">About</a></nav>
+<a class="btn" href="#contact">Start a project</a>
+</div>
+</header>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Digital innovation studio / Leribe, Lesotho</p>
-        <h1>We make the <span>future</span> feel <i>obvious.</i></h1>
-        <p class="hero-intro">Astro Tech & Design turns ambitious ideas into intelligent digital experiences that help businesses move forward with clarity.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="catalogue.html">Build what's next <span>↗</span></a>
-          <a class="text-link" href="catalogue.html">Explore our capabilities <span>↗</span></a>
-        </div>
-      </div>
-      <div class="hero-visual galaxy" aria-label="A glowing galaxy with orbiting planets">
-        <span class="galaxy-stars"></span>
-        <span class="galaxy-orbit orbit-a"></span><span class="galaxy-orbit orbit-b"></span><span class="galaxy-orbit orbit-c"></span>
-        <span class="galaxy-sun"><svg class="galaxy-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 21 9c1-3 5-3 6 0l11 29h-7l-3-8H20l-3 8h-7Zm12-14h4l-2-7-2 7Z"/><path d="M18 26h15"/></svg></span>
-        <span class="galaxy-planet planet-a"></span><span class="galaxy-planet planet-b"></span><span class="galaxy-planet planet-c"></span>
-        <span class="galaxy-label label-a">TECH / 01</span><span class="galaxy-label label-b">DESIGN / 02</span>
-        <div class="visual-caption">SYSTEMS<br /><strong>IN MOTION</strong></div>
-      </div>
-      <div class="hero-scroll"><span>01</span><div></div><span>Scroll to explore</span></div>
-    </section>
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<h1>We make the future feel obvious.</h1>
+<p>Astro Tech &amp; Design builds websites, AI tools and brands for businesses in Lesotho and beyond.</p>
+<div class="cta"><a class="btn" href="#products">See our products</a><a class="btn ghost" href="#contact">Start a project</a></div>
+</div>
+<svg class="ridge" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 170V95L120 60 230 100 360 38 470 92 610 52 740 104 880 30 1010 84 1110 58 1200 92V170Z" fill="#101A4A"/>
+<path d="M0 170V128L150 96 280 134 430 88 560 130 700 100 850 138 990 94 1100 126 1200 108V170Z" fill="#060A20"/>
+<path d="M360 38l-3 9-9 3 9 3 3 9 3-9 9-3-9-3z" fill="#fff"/>
+<path d="M880 30l-3 9-9 3 9 3 3 9 3-9 9-3-9-3z" fill="#1DB36A"/>
+<circle cx="120" cy="30" r="2" fill="#fff"/><circle cx="560" cy="18" r="2" fill="#fff"/><circle cx="1090" cy="22" r="2" fill="#fff"/><circle cx="700" cy="40" r="1.5" fill="#fff"/>
+</svg>
+</section>
 
-    <section class="signal-bar section-wrap reveal" aria-label="Company highlights">
-      <div class="signal-item"><span class="signal-number">01</span><span class="signal-copy">Strategy with<br />substance</span></div>
-      <div class="signal-item"><span class="signal-number">02</span><span class="signal-copy">Technology that<br />moves people</span></div>
-      <div class="signal-item"><span class="signal-number">03</span><span class="signal-copy">Design that<br />earns attention</span></div>
-    </section>
+<section id="products">
+<div class="wrap">
+<h2>Tools we’ve built ourselves</h2>
+<p class="lead">Three Astro products you can use today.</p>
+<div class="prod">
+<article class="panel">
+<div class="shot"><span>Replace with screenshot<br>images/bio-tutor.png</span><img src="images/bio-tutor.png" alt="Astro Bio Tutor screenshot" onerror="this.remove()"></div>
+<div class="badges"><span class="badge on">Free to try</span><span class="badge">Web app</span></div>
+<h3>Astro Bio Tutor</h3>
+<p>An AI study partner for biology. Ask a question, get a clear explanation and guidance, any time you need it.</p>
+<a class="btn" href="https://astro-biotutor.onrender.com" target="_blank" rel="noopener">Try the free AI Bio Tutor</a>
+<p style="font-size:14px">First load can take up to a minute while the tutor wakes up.</p>
+</article>
+<article class="panel">
+<div class="shot"><span>Replace with screenshot<br>images/codal.png</span><img src="images/codal.png" alt="Codal terminal screenshot" onerror="this.remove()"></div>
+<div class="badges"><span class="badge on">Available on Termux</span><span class="badge">More platforms soon</span></div>
+<h3>Codal</h3>
+<p>An AI coding agent for your phone’s terminal. Type a task in plain English and Codal reads your project, writes or edits code, and runs commands, asking permission before anything risky. Bring your own free Gemini, Groq or OpenRouter key.</p>
+<div class="term" aria-label="Example Codal session"><span class="g">$</span> codal "add a contact page"
+<span class="m">Reading project files…</span>
+<span class="m">Editing contact.html</span>
+Run <span class="g">npm test</span>? [y/N] <span class="cur"></span></div>
+<a class="btn green" href="https://wa.me/26659921847?text=Hi%2C%20I%27d%20like%20to%20buy%20Codal" target="_blank" rel="noopener">Buy on WhatsApp</a>
+</article>
+<article class="panel">
+<div class="shot"><span>Replace with screenshot<br>images/gather.png</span><img src="images/gather.png" alt="Gather screenshot" onerror="this.remove()"></div>
+<div class="badges"><span class="badge on">Live</span><span class="badge">Social platform</span></div>
+<h3>Gather</h3>
+<p>A social platform where people connect, share and come together. Edit this description to match what Gather does.</p>
+<a class="btn" href="https://gather-web-lvkv.onrender.com" target="_blank" rel="noopener">Open Gather</a>
+<p style="font-size:14px">First load can take up to a minute while the server wakes up.</p>
+</article>
+</div>
+</div>
+</section>
 
-    <section class="services section-wrap reveal" id="services">
-      <div class="section-heading"><p class="eyebrow section-heading-label">What we do</p><h2 class="section-title">Ideas, engineered<br /><span>for impact.</span></h2></div>
-      <div class="services-grid">
-        <article class="service-card featured"><span class="card-index">01 / 04</span><span class="card-icon icon-web" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="30" rx="3"/><path d="M5 16h38M12 24l5 4-5 4M21 32h9"/></svg></span><h3>Web<br />development</h3><p>Fast, responsive websites and digital platforms that make your business easy to find and trust.</p><a href="catalogue.html">View service <span>↗</span></a></article>
-        <article class="service-card"><span class="card-index">02 / 04</span><span class="card-icon icon-support" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 25a16 16 0 0 1 32 0v8M8 27H6a3 3 0 0 0-3 3v5a3 3 0 0 0 3 3h5V27H8ZM40 27h2a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-5V27h3Z"/><path d="M35 38c-2 4-6 6-11 6h-4"/></svg></span><h3>IT<br />support</h3><p>Practical technical support that keeps your people productive and your systems moving.</p><a href="it-support.html">View service <span>↗</span></a></article>
-        <article class="service-card"><span class="card-index">03 / 04</span><span class="card-icon icon-design" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m31 6 11 11L18 41H7V30L31 6Z"/><path d="m26 11 11 11M7 41l9-2-7-7-2 9ZM30 34h11"/></svg></span><h3>Graphic<br />design</h3><p>Clear, memorable visuals for brands that want to show up with confidence.</p><a href="catalogue.html">View service <span>↗</span></a></article>
-        <article class="service-card"><span class="card-index">04 / 04</span><span class="card-icon icon-mobile" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="4"/><path d="M20 9h8M21 38h6M38 18a7 7 0 0 1 7 7v3M38 23a2 2 0 0 1 2 2v3"/></svg></span><h3>Mobile repair<br />& hardware</h3><p>Reliable mobile software and hardware repair for the devices your work depends on.</p><a href="catalogue.html">View service <span>↗</span></a></article>
-      </div>
-    </section>
+<section id="services" style="background:var(--deep)">
+<div class="wrap">
+<h2>What we do for your business</h2>
+<div class="svc">
+<div class="row"><h3>Web development</h3><p>Fast, responsive websites and platforms that make your business easy to find and trust.</p><a href="web-development.html">See details</a></div>
+<div class="row"><h3>IT support</h3><p>Practical support that keeps your people productive and your systems moving.</p><a href="it-support.html">See details</a></div>
+<div class="row"><h3>Graphic design</h3><p>Clear, memorable visuals for brands that want to show up with confidence.</p><a href="graphic-design.html">See details</a></div>
+<div class="row"><h3>Mobile repair &amp; hardware</h3><p>Reliable software and hardware repair for the devices your work depends on.</p><a href="mobile-repair.html">See details</a></div>
+</div>
+</div>
+</section>
 
-    <section class="ai-tutor section-wrap reveal" aria-labelledby="ai-tutor-title">
-      <div class="ai-tutor-glow"></div>
-      <div class="ai-tutor-copy">
-        <p class="eyebrow"><span class="status-dot"></span> An Astro product / Built for curious minds</p>
-        <h2 id="ai-tutor-title">Meet your new<br /><span>biology study partner.</span></h2>
-        <p>Learn biology with clear explanations, helpful guidance, and an AI tutor that is ready whenever you are.</p>
-        <a class="button button-primary" href="https://astro-biotutor.onrender.com" target="_blank" rel="noreferrer">Try the Free AI Bio Tutor <span>↗</span></a>
-      </div>
-      <div class="ai-tutor-mark" aria-hidden="true"><span>AI</span><small>BIO<br />TUTOR</small></div>
-    </section>
+<section id="work">
+<div class="wrap">
+<h2>Recent work</h2>
+<p class="lead">A few projects we’ve delivered.</p>
+<div class="grid">
+<div class="proj"><div class="shot"><span>Replace with screenshot<br>images/work-1.png</span><img src="images/work-1.png" alt="" onerror="this.remove()"></div><b>Project title</b><span>What you built for them</span></div>
+<div class="proj"><div class="shot"><span>Replace with screenshot<br>images/work-2.png</span><img src="images/work-2.png" alt="" onerror="this.remove()"></div><b>Project title</b><span>What you built for them</span></div>
+<div class="proj"><div class="shot"><span>Replace with screenshot<br>images/work-3.png</span><img src="images/work-3.png" alt="" onerror="this.remove()"></div><b>Project title</b><span>What you built for them</span></div>
+<div class="proj"><div class="shot"><span>Replace with screenshot<br>images/work-4.png</span><img src="images/work-4.png" alt="" onerror="this.remove()"></div><b>Project title</b><span>What you built for them</span></div>
+</div>
+</div>
+</section>
 
-    <section class="statement section-wrap reveal" id="work"><p class="eyebrow">The Astro standard</p><h2>Local insight.<br /><span>Global ambition.</span></h2><div class="statement-bottom"><p>We believe the most powerful technology is the kind that feels human. From Lesotho to the world, we create work with a point of view, a purpose, and a little more possibility built in.</p><div class="coordinates"><span>29.3158° S</span><span>27.4869° E</span><small>MADE IN LESOTHO<br />BUILT FOR EVERYWHERE</small></div></div></section>
+<section id="about" class="about">
+<div class="wrap">
+<div>
+<h2>Local insight. Global ambition.</h2>
+<p class="lead">We believe the most powerful technology feels human. From Lesotho to the world, we make work with a point of view, a purpose and a little more possibility built in.</p>
+</div>
+<p class="coord">Based in Leribe, Lesotho<br>29.3158° S, 27.4869° E<br>Made in Lesotho, built for everywhere.</p>
+</div>
+</section>
 
-    <section class="contact section-wrap reveal" id="contact"><div class="contact-panel"><div><p class="eyebrow">Have a good idea?</p><h2>Let's make it<br /><span>real.</span></h2></div><div class="contact-details"><a href="mailto:kamohelocheele98@gmail.com"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email</span>kamohelocheele98@gmail.com</a><a href="https://wa.me/26663608351" target="_blank" rel="noreferrer"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z"/><path d="M8.2 8.5c.3 2.1 1.6 3.7 3.8 4.9.6.3 1.2.2 1.6-.3l.5-.6-1.5-1.1-.7.6c-.9-.5-1.5-1.1-1.9-1.8l.5-.7-1-1.5-.7.5c-.5.4-.7.9-.6 1.5Z"/></svg><span>WhatsApp</span>+266 6360 8351</a><div class="phone-list"><span><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.5 5 6c-.8.5-1.1 1.5-.7 2.4 2 4.8 5.1 7.9 9.9 9.9.9.4 1.9.1 2.4-.7l1.5-2.5-3.2-1.8-1.5 1.5c-2-1-3.6-2.6-4.6-4.6l1.5-1.5-1.8-3.2Z"/></svg>Call</span><a href="tel:+26663608351">+266 6360 8351</a><a href="tel:+26659921847">+266 5992 1847</a></div></div></div></section>
-  </main>
+<section id="contact">
+<div class="wrap contact">
+<div>
+<h2>Have a good idea? Let’s make it real.</h2>
+<p class="lead" style="margin-bottom:24px">Tell us what you need. Sending this opens WhatsApp with your message ready to go.</p>
+<form id="f">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>What do you need?<select name="service"><option>Web development</option><option>IT support</option><option>Graphic design</option><option>Mobile repair &amp; hardware</option><option>Codal</option><option>Something else</option></select></label>
+<label>Message<textarea name="msg" required></textarea></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+</form>
+</div>
+<div class="links">
+<a class="btn green" href="https://wa.me/26663608351" target="_blank" rel="noopener">WhatsApp +266 6360 8351</a>
+<a class="btn ghost" href="tel:+26663608351">Call +266 6360 8351</a>
+<a class="btn ghost" href="tel:+26659921847">Call +266 5992 1847</a>
+<a class="btn ghost" href="mailto:kamohelocheele98@gmail.com">kamohelocheele98@gmail.com</a>
+<p>Leribe, Lesotho. We reply fastest on WhatsApp.</p>
+</div>
+</div>
+</section>
+</main>
 
-  <footer class="site-footer section-wrap"><a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>ASTRO <em>TECH & DESIGN</em></span></a><p>Innovating Technology, Designing The Future</p><span class="footer-meta"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>© 2026 Astro Tech & Design</span></span></footer>
-  <script src="script.js"></script>
+<nav class="tabs" aria-label="Quick links"><a href="#top">Home</a><a href="#products">Products</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<footer>
+<div class="wrap">
+<span>© 2026 Astro Tech &amp; Design. Innovating Technology, Designing The Future.</span>
+<span><a href="privacy.html">Privacy</a> &nbsp; <a href="terms.html">Terms</a></span>
+</div>
+</footer>
+
+<script>
+var f=document.getElementById('f');
+document.querySelectorAll('[data-s]').forEach(function(a){a.addEventListener('click',function(){f.service.value=a.dataset.s})});
+f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
+var t='Hi Astro Tech & Design, I’m '+d.get('name')+'. I’m interested in: '+d.get('service')+'. '+d.get('msg');
+window.open('https://wa.me/26663608351?text='+encodeURIComponent(t),'_blank')});
+</script>
 </body>
 </html>
